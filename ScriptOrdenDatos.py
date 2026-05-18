@@ -35,10 +35,10 @@ try:
     archivo_salida = os.path.join(directorio_actual, f'datos_consolidados_{codigo_estacion}_5anios.csv')
     df_5_anios.to_csv(archivo_salida, index=False)
     
-    print(f"✅ ¡Éxito! Datos filtrados desde {anio_minimo} hasta {anio_maximo}.")
+    print(f"Datos filtrados desde {anio_minimo} hasta {anio_maximo}.")
     print(f"Archivo guardado como: {archivo_salida}\n")
 
 except FileNotFoundError:
-    print(f"❌ Error: No se encontraron los archivos base (tmax_cr2met_day.csv o tmin_cr2met_day.csv). Verifica que estén en {directorio_actual}")
+    print(f"Error: No se encontraron los archivos base (tmax_cr2met_day.csv o tmin_cr2met_day.csv). Verifica que estén en {directorio_actual}")
 except KeyError:
-    print(f"❌ Error: El código de estación {codigo_estacion} no existe en la base de datos o está mal escrito.")
+    print(f"Error: El código de estación {codigo_estacion} no existe en la base de datos o está mal escrito.")
